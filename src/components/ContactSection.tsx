@@ -136,6 +136,7 @@ export default function ContactSection() {
                       Dalej <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
                     </button>
                     <p className="text-center text-xs text-zinc-600 font-manrope">Bezpłatna konsultacja &middot; Zero spamu</p>
+                    <p className="text-center text-[11px] leading-relaxed text-zinc-600 font-manrope">Administratorem danych jest DP DYNEX sp. z o.o. Dane wykorzystamy, żeby odpowiedzieć na zgłoszenie i umówić konsultację. Szczegóły i Twoje prawa: <a href="/polityka-prywatnosci" className="underline hover:text-white">Polityka prywatności</a>.</p>
                   </form>
                 )}
 
