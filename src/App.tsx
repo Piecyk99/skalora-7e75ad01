@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Index from "./pages/Index.tsx";
 import CRM from "./pages/CRM.tsx";
 import Login from "./pages/Login.tsx";
+import PrivacyRedirect from "./pages/PrivacyRedirect.tsx";
 
 import NotFound from "./pages/NotFound.tsx";
 import RequireAuth from "@/components/RequireAuth";
@@ -32,6 +33,7 @@ const App = () => (
                 </RequireAuth>
               }
             />
+            <Route path="/polityka-prywatnosci" element={<PrivacyRedirect />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

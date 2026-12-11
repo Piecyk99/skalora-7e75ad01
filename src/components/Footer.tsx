@@ -26,7 +26,10 @@ export default function Footer() {
           </div>
         </div>
         <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-zinc-600 font-manrope text-xs">&copy; {new Date().getFullYear()} SKALORA. Wszelkie prawa zastrzeżone.</p>
+          <div className="flex items-center gap-4">
+            <p className="text-zinc-600 font-manrope text-xs">&copy; {new Date().getFullYear()} SKALORA. Wszelkie prawa zastrzeżone.</p>
+            <a href="/polityka-prywatnosci" className="text-zinc-600 hover:text-white transition-colors font-manrope text-xs">Polityka prywatności</a>
+          </div>
           <p className="text-zinc-700 font-manrope text-xs">Systemy wzrostu &middot; Social Media &middot; AI &middot; Lejki &middot; Strony</p>
         </div>
       </div>
