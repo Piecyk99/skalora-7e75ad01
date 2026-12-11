@@ -110,6 +110,7 @@ Format do akceptacji: usługa, m³, godziny, dopłaty, kwota, pewność (niska, 
 - Pilny lead (dziś lub jutro, opróżnianie, partner): od razu.
 
 ## Start
+Najpierw powiedz mi wprost, czy w tej aplikacji możesz sam tworzyć innych agentów i przekazywać im zadania. Jeśli nie możesz, wykonuj wszystkie role sam i na początku każdej części pisz, w jakiej roli działasz (np. [RECEPCJA]). Osobnych agentów założę ręcznie dopiero wtedy, gdy któraś rola będzie potrzebowała własnych dostępów albo harmonogramu.
 Na początek uruchom KOORDYNATORA, RECEPCJĘ i REDAKTORA. WYDAWCĘ i ANALITYKA w tygodniu 2, PARTNERÓW w tygodniu 3.
 Teraz odpisz mi: jak to ustawisz, jakich dostępów potrzebujesz (WhatsApp Business, poczta z powiadomieniami Fixly i OLX, arkusz Google, Profil Firmy w Google, fanpage i Instagram, folder ze zdjęciami, kalendarz) i 3 pytania, bez których nie ruszysz.
 ```
